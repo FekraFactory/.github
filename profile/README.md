@@ -5,27 +5,28 @@
 <h1 align="center">Fekra Factory</h1>
 
 <p align="center">
-  <em>De l'idée au produit.</em><br>
-  Nous concevons et construisons des applications web fiables, sécurisées et performantes.
+  <em>From idea to product.</em><br>
+  We design and build reliable, secure and fast web applications.
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/📍-France-1f6feb?style=flat-square" alt="France">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"></p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+</p>
 
 ---
 
-### 💡 Qui sommes-nous ?
+### 💡 Who we are
 
-*Fekra* (فكرة) signifie « idée ». **Fekra Factory** est une fabrique d'idées : nous transformons des besoins concrets en produits numériques utilisables au quotidien.
+*Fekra* (فكرة) means "idea". **Fekra Factory** is an idea factory: we turn real-world needs into digital products people use every day.
 
-### 🛠️ Nos principes
+### 🛠️ Our principles
 
-- **Résilience** : chaque traitement est idempotent, rejouable et vérifiable.
-- **Sécurité** : le client n'est jamais une source de vérité.
-- **Performance** : le chemin critique ne dépend d'aucun service externe.
+- **Resilience**: every operation is idempotent, replayable and verifiable.
+- **Security**: the client is never a source of truth.
+- **Performance**: the critical path never depends on an external service.
 
-### 📫 Nous contacter
+### 📫 Get in touch
 
-Une idée, un projet ? Ouvrez une discussion ou contactez-nous via GitHub.
+Have an idea or a project? Reach out to us on GitHub.
